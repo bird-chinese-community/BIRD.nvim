@@ -97,6 +97,14 @@ local syntax_buffer = new_buffer({
   "if bt_check_assign(net, 1) then accept;",
   "route net = 10.0.0.0/8{16,24};",
   "route net = ::/0;",
+  "host yes;",
+  "prefix off;",
+  "prefix set peers;",
+  "ignore otc on;",
+  "show radv interfaces",
+  "if defined(evpn_esi) then accept;",
+  "net.evpn_esi",
+  "ignore max length;",
 })
 vim.cmd("runtime! syntax/bird2.vim")
 
@@ -118,6 +126,14 @@ equal("bird2BridgeSourceConst", syntax_group(6, "KBR_SRC_DYNAMIC"), "bridge sour
 equal("bird2BuiltinFunc", syntax_group(7, "bt_check_assign"), "BIRD test builtin syntax")
 equal("bird2Prefix", syntax_group(8, "{16,24}"), "IPv4 prefix range suffix syntax")
 equal("bird2Prefix", syntax_group(9, "::/0"), "compressed IPv6 prefix syntax")
+equal("bird2ConfigKw", syntax_group(10, "host"), "direct host switch")
+equal("bird2ConfigKw", syntax_group(11, "prefix"), "direct prefix switch")
+equal("bird2Type", syntax_group(12, "prefix set"), "prefix set declaration")
+equal("bird2BgpPhraseKw", syntax_group(13, "otc"), "ignore otc")
+equal("bird2CliShowPhraseKw", syntax_group(14, "interfaces"), "show radv interfaces")
+equal("bird2RouteAttr", syntax_group(15, "evpn_esi"), "EVPN route attribute")
+equal("bird2Property", syntax_group(16, "evpn_esi"), "EVPN network property")
+equal("bird2RpkiPhraseKw", syntax_group(17, "ignore"), "ignore max length")
 
 vim.bo[syntax_buffer].formatoptions = "tcqj"
 bird2.on_attach(syntax_buffer)
