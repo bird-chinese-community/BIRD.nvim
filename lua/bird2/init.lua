@@ -5,7 +5,7 @@
 
 local M = {}
 
-M.version = "1.0.14"
+M.version = "1.0.15"
 
 --- Default configuration
 --- @type bird2.Config

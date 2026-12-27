@@ -2,7 +2,7 @@
 
 Author:  BIRD Chinese Community <dev-bird@xmsl.dev>
 License: MPL-2.0
-Version: 1.0.14
+Version: 1.0.15
 
 ==============================================================================
 TABLE OF CONTENTS					*bird2-contents*

@@ -14,6 +14,16 @@ All notable changes to BIRD.nvim are documented in this file.
 
 <!-- changeset-release-marker -->
 
+## [1.0.15] - 2026-12-27
+
+### ✨ Added / 新增
+
+- ✨ **支持 BIRD 2.20 和 3.4 的新增语法** / **Highlight BIRD 2.20 and 3.4 syntax**
+
+  高亮 Direct 的 host 和 prefix 开关、BGP 通道的 ignore otc、evpn_esi 路由属性和 show radv interfaces 命令。
+
+  Highlight Direct host and prefix switches, BGP ignore otc, the evpn_esi route attribute and show radv interfaces.
+
 ## [1.0.14] - 2026-07-19
 
 ### 🐛 Fixed / 修复
@@ -204,6 +214,7 @@ All notable changes to BIRD.nvim are documented in this file.
   checks, an ftplugin, BIRD 2 syntax, bilingual READMEs, vimdoc, and the initial
   test suite.
 
+[1.0.15]: https://github.com/bird-chinese-community/BIRD.nvim/releases/tag/v1.0.15
 [1.0.14]: https://github.com/bird-chinese-community/BIRD.nvim/releases/tag/v1.0.14
 [1.0.13]: https://github.com/bird-chinese-community/BIRD.nvim/releases/tag/v1.0.13
 [1.0.11]: https://github.com/bird-chinese-community/BIRD.nvim/releases/tag/v1.0.11
